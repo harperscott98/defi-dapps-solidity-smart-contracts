@@ -5,9 +5,6 @@
 Note: The only place where you can omit the data location is with state variables since they will always be stored in the account’s storage.
 
 
-truffle test
-
-
 ## Run on Remix
 
 Run the following command in your project directory:
